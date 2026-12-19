@@ -90,15 +90,8 @@ SHA-256 checksums. CI runs on Windows and Linux.
 
 ## At work
 
-**Software development intern, Banco do Brasil** · Mar 2026 to present
-
-- Built a Flask and Tailwind portal that puts the department's tools in one
-  place, with sector management, bulk editing and versioned releases. I
-  designed the database and own every layer, including the DB2 integration.
-- Built a 4-screen dashboard that tracks decarbonization credits. Its importer
-  reads 50 spreadsheets from two sectors without code changes.
-- Cut a registration update from 2 to 3 hours of manual work to under one hour.
-- Set up and maintain the Linux server the team's tools run on.
+Software development intern at Banco do Brasil, working on internal tools
+with Python.
 
 <img src="./assets/stack-dayjob.svg" width="396" alt="Python, Flask, pandas, SQLite, Linux" />
 
